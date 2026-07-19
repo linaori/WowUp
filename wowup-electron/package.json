@@ -135,7 +135,7 @@
     "messageformat": "2.3.0",
     "mocha": "9.2.2",
     "ng-gallery": "6.0.1",
-    "ngx-translate-messageformat-compiler": "5.0.1",
+    "ngx-translate-messageformat-compiler": "7.3.0",
     "node-addon-api": "5.0.0",
     "node-cache": "5.1.2",
     "node-gyp": "9.0.0",
